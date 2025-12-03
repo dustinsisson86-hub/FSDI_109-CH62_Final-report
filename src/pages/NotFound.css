@@ -1,0 +1,19 @@
+/* NotFound.css */
+.notfound {
+  display: flex;
+  flex-direction: column;   /* stack heading, text, link */
+  justify-content: center;  /* vertical centering */
+  align-items: center;      /* horizontal centering */
+  min-height: 100vh;        /* full viewport height */
+  text-align: center;       /* center inline text */
+}
+
+h1 {
+  margin-bottom: 1rem;
+  font-size: 5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}

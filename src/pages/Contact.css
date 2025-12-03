@@ -1,0 +1,28 @@
+.contact-page {
+  padding: 2rem;
+  color: #32475b;
+}
+
+.contact-info, .contact-hours, .contact-socials {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  font-size: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.contact-info:hover,
+.contact-hours:hover,
+.contact-socials:hover {
+  transform: translateY(-8px); 
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25); 
+  cursor: pointer; 
+
+}
+
+  
+
+
